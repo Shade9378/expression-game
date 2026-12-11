@@ -2,7 +2,7 @@
 
 A computer vision-based desktop game for practising facial expression recognition and imitation.
 
-[Technical Details](output/technical_details.md) | [Training Results](output/training_results.md)
+[Project Overview](https://shade9378.github.io/personal-website/projects/expression-game/) | [Technical Details](output/technical_details.md) | [Training Results](output/training_results.md)
 
 ![Live practise](output/demo/live_practise.png)
 
