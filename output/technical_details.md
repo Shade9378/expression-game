@@ -1,6 +1,6 @@
 # Technical details
 
-[Setup](../README.md#setup) | [Training results](training_results.md)
+[Project Overview](https://shade9378.github.io/personal-website/projects/expression-game/) | [Technical Details](technical_details.md) | [Training Results](training_results.md) | [Setup](../README.md#setup)
 
 ## App
 

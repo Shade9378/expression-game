@@ -1,5 +1,7 @@
 # Experiments
 
+[Project Overview](https://shade9378.github.io/personal-website/projects/expression-game/) | [Technical Details](../output/technical_details.md) | [Training Results](../output/training_results.md) | [Setup](../README.md#setup)
+
 Optional tools, included in Git. App startup and normal training do not require this folder. Outputs go to ignored `results/`; old reports are kept in ignored `notes/experiment_archive/`.
 
 | File | Purpose |
