@@ -48,6 +48,16 @@ Test set: 3,589 images. PyTorch: mean +/- sample SD, seeds 42/43/44. ONNX: seed 
 
 All CNN runs trained for eight epochs. The reported test scores use weights saved after epoch 8, except EfficientNet-B0 seed 43, which uses epoch 7. FP16 and INT8 conversion uses seed-42 checkpoints; INT8 uses static per-channel QDQ quantization calibrated on 256 training-only samples.
 
+### Inference performance
+
+ONNX Runtime CPU latency in ms, mean +/- SD across 200 timed calls after 20 warmup calls. Model inference only; excludes webcam capture and face processing. Lower is faster.
+
+| Model | FP32 | FP16 | INT8 |
+| --- | ---: | ---: | ---: |
+| ResNet18 | 4.01 +/- 0.90 | 7.52 +/- 1.06 | 12.30 +/- 6.09 |
+| MobileNetV3-Small | 1.46 +/- 0.44 | 2.87 +/- 0.51 | 1.88 +/- 0.63 |
+| EfficientNet-B0 | 4.20 +/- 0.88 | 14.84 +/- 3.26 | 17.39 +/- 2.27 |
+
 ## Feature comparison
 
 Seed 42: freeze the trained ResNet18 to extract 512 image features; use MediaPipe for 96 normalized landmark coordinates. Each input combination below is trained on a separated MLP, training-only standardization, no image augmentation during extraction. MLP: input -> 128 -> ReLU -> Dropout(0.2) -> 64 -> ReLU -> 7.
