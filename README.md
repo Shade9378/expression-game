@@ -1,8 +1,10 @@
 # Facial Expression Practise Game
 
+Project overview: [https://shade9378.github.io/personal-website/projects/expression-game/](https://shade9378.github.io/personal-website/projects/expression-game/)
+
 A computer vision-based desktop game for practising facial expression recognition and imitation.
 
-[Project Overview](https://shade9378.github.io/personal-website/projects/expression-game/) | [Technical Details](output/technical_details.md) | [Training Results](output/training_results.md) | [Setup](#setup)
+[Technical Details](output/technical_details.md) | [Training Results](output/training_results.md) | [Setup](#setup)
 
 ![Live practise](output/demo/live_practise.png)
 
